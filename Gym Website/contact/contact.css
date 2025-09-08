@@ -1,0 +1,289 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+nav.first_section {
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  background: white;
+  z-index: 999;
+  transition: all 0.4s ease;
+  gap: 20px;
+}
+
+nav.first_section.shrink {
+  padding: 2px 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.list_section {
+  margin-right: 40px;
+}
+
+.image_section img {
+  width: 550px;
+  transition: all 0.4s ease;
+}
+
+nav.first_section.shrink .image_section img {
+  width: 250px;
+}
+
+
+nav.first_section.shrink .list_section ul li a {
+  letter-spacing: 2px;
+}
+
+.list_section ul {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.list_section li {
+  list-style: none;
+}
+
+.list_section ul li a {
+  text-decoration: none;
+  font-size: 20px;
+  letter-spacing: 3px;
+  color: black;
+  position: relative;
+}
+
+.list_section ul li a:hover {
+  color: rgb(34, 20, 11);
+}
+
+.form-container {
+    text-align: center;
+    font-size: 20px;
+    letter-spacing: 1px;
+    padding-bottom: 40px;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    width: 350px;
+    justify-content: center;
+    gap: 20px;
+}
+input, textarea {
+    padding: 13px;
+    text-align: left;
+    box-shadow: 0 6px 0 rgb(216, 216, 216);
+     border: none;
+         background-color: rgb(246, 246, 246);
+}
+button {
+    padding: 12px;
+    font-size: 20px;
+    cursor: pointer;
+    background-color: rgb(229, 171, 63);
+    border: none;
+    letter-spacing: 1px;
+    padding-top: 10px;
+}
+button:hover{
+  background-color: rgb(245, 200, 116);
+}
+
+.formdata {
+    display: flex;
+    justify-content: center;
+}
+
+.form-container h1,h2{
+  color: rgb(191, 139, 40);
+}
+
+
+.Five_section {
+  background-color: black;
+  width: 100%;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+.para_text {
+  display: flex;
+  justify-content: space-around;
+}
+
+.paragraph_data {
+  color: white;
+}
+
+.second_paragrapgh_data {
+  color: white;
+}
+
+.lastlink {
+  text-align: center;
+  font-size: 20px;
+  color: white;
+  margin-top: 30px;
+}
+
+.lastlink a {
+  text-decoration: none;
+  color: white;
+  font-size: 25px;
+  letter-spacing: 1px;
+  margin-top: 20px;
+}
+.list_section ul li a.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 100%;
+  height: 2px;
+  background-color: brown;
+}
+
+
+/* --------------------- Small Phones (max-width: 480px) --------------------- */
+@media (max-width: 480px) {
+  nav.first_section {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .image_section img {
+    width: 180px;
+  }
+
+  .list_section ul {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .list_section ul li a {
+    font-size: 16px;
+    letter-spacing: 1px;
+  }
+
+  form {
+    width: 90%;
+  }
+
+  input, textarea {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  button {
+    font-size: 16px;
+    padding: 10px;
+  }
+
+  .para_text {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .lastlink {
+    font-size: 16px;
+  }
+
+  .lastlink a {
+    font-size: 18px;
+  }
+}
+
+
+/* --------------------- Normal Phones (481px - 767px) --------------------- */
+@media (min-width: 481px) and (max-width: 767px) {
+  nav.first_section {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .image_section img {
+    width: 220px;
+  }
+
+  .list_section ul {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .list_section ul li a {
+    font-size: 18px;
+    letter-spacing: 2px;
+  }
+
+  form {
+    width: 90%;
+  }
+
+  .para_text {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+}
+
+
+/* --------------------- Tablets (768px - 1024px) --------------------- */
+@media (min-width: 768px) and (max-width: 1024px) {
+  nav.first_section {
+    padding: 15px 20px;
+    gap: 30px;
+  }
+
+  .image_section img {
+    width: 300px;
+  }
+
+  .list_section ul {
+    gap: 20px;
+  }
+
+  .list_section ul li a {
+    font-size: 18px;
+  }
+
+  form {
+    width: 70%;
+  }
+
+  .para_text {
+    flex-direction: row;
+    gap: 20px;
+    text-align: center;
+  }
+}
+
+
+/* --------------------- Small Laptops (1025px - 1280px) --------------------- */
+@media (min-width: 1025px) and (max-width: 1280px) {
+  .image_section img {
+    width: 400px;
+  }
+
+  .list_section ul li a {
+    font-size: 19px;
+  }
+
+  form {
+    width: 400px;
+  }
+} 
+
+
+
+
